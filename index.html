@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f7ee">
+  <title>Fruit Match 🍓</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">🍉</span><div><h1>Fruit Match</h1><p>بازی آرام و شیرین حافظه</p></div></div>
+      <button class="sound-btn" id="soundBtn" aria-label="صدا روشن یا خاموش">🔈</button>
+    </header>
+    <section class="panel" id="startPanel">
+      <div class="hero-fruit">🍓 🍊 🍇</div>
+      <h2>آماده‌ای بازی کنیم؟</h2>
+      <p>کارت‌ها رو برگردون و میوه‌های مشابه رو پیدا کن.</p>
+      <button class="primary" id="startBtn">شروع بازی</button>
+      <p class="saved" id="savedInfo"></p>
+    </section>
+    <section class="game hidden" id="gamePanel">
+      <div class="stats">
+        <div><span>مرحله</span><strong id="level">۱</strong></div>
+        <div><span>جفت‌های پیدا شده</span><strong id="pairs">۰ / ۴</strong></div>
+      </div>
+      <div class="progress"><div id="progressFill"></div></div>
+      <div class="board" id="board" aria-label="صفحه کارت‌های میوه"></div>
+      <p class="message" id="message" aria-live="polite">دو کارت رو انتخاب کن 🍀</p>
+      <button class="quiet-btn" id="homeBtn">بازگشت به خانه</button>
+    </section>
+    <section class="panel hidden" id="winPanel">
+      <div class="hero-fruit">🎉 🍍 🎉</div>
+      <h2>آفرین! مرحله تموم شد</h2>
+      <p id="winText">همه میوه‌ها رو پیدا کردی.</p>
+      <button class="primary" id="nextBtn">مرحله بعدی</button>
+      <button class="quiet-btn" id="winHomeBtn">بازگشت به خانه</button>
+    </section>
+    <footer>بدون عجله، فقط برای سرگرمی 💚</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
